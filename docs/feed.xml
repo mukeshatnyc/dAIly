@@ -4,7 +4,14 @@
   <link href="https://aigenos.github.io/dAIly/"/>
   <link rel="self" href="https://aigenos.github.io/dAIly/feed.xml"/>
   <id>https://aigenos.github.io/dAIly/</id>
-  <updated>2026-11-27T00:00:00+00:00</updated>
+  <updated>2026-11-28T00:00:00+00:00</updated>
+  <entry>
+    <title>dAIly — November 28, 2026: Google has published DeepCrossAttention, a technique that optimizes transformer residual connections to achieve comparable model quality up to 3x faster. By decoupling…</title>
+    <link href="https://aigenos.github.io/dAIly/digests/digest_20261128.html"/>
+    <id>https://aigenos.github.io/dAIly/digests/digest_20261128.html</id>
+    <updated>2026-11-28T00:00:00+00:00</updated>
+    <summary>Google has published DeepCrossAttention, a technique that optimizes transformer residual connections to achieve comparable model quality up to 3x faster. By decoupling…</summary>
+  </entry>
   <entry>
     <title>dAIly — November 27, 2026: Hugging Face has released Swarms, Flocks, Gangs: How to build, train, and evaluate multi-agent systems, a framework for managing multi-agent workflows. This resource…</title>
     <link href="https://aigenos.github.io/dAIly/digests/digest_20261127.html"/>
