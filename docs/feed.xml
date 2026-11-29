@@ -4,7 +4,14 @@
   <link href="https://aigenos.github.io/dAIly/"/>
   <link rel="self" href="https://aigenos.github.io/dAIly/feed.xml"/>
   <id>https://aigenos.github.io/dAIly/</id>
-  <updated>2026-11-28T00:00:00+00:00</updated>
+  <updated>2026-11-29T00:00:00+00:00</updated>
+  <entry>
+    <title>dAIly — November 29, 2026: The research paper FP64 Is All You Want, INT8 Is All You Need, FP4/6/8 Is All You Have (arXiv:2609.37693) has emerged as a challenge to the current industry-wide race…</title>
+    <link href="https://aigenos.github.io/dAIly/digests/digest_20261129.html"/>
+    <id>https://aigenos.github.io/dAIly/digests/digest_20261129.html</id>
+    <updated>2026-11-29T00:00:00+00:00</updated>
+    <summary>The research paper FP64 Is All You Want, INT8 Is All You Need, FP4/6/8 Is All You Have (arXiv:2609.37693) has emerged as a challenge to the current industry-wide race…</summary>
+  </entry>
   <entry>
     <title>dAIly — November 28, 2026: Google has published DeepCrossAttention, a technique that optimizes transformer residual connections to achieve comparable model quality up to 3x faster. By decoupling…</title>
     <link href="https://aigenos.github.io/dAIly/digests/digest_20261128.html"/>
