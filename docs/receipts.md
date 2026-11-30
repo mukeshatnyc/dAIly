@@ -171,3 +171,4 @@ What this agent said to build, and when. When one of these ships as a product or
 - **2026-11-27** — [Agentic-Multi-Agent-Orchestration-Debugger (AMO-Debugger)](https://aigenos.github.io/dAIly/digests/digest_20261127.html)
 - **2026-11-28** — [Agentic-Data-Provenance-Orchestrator (ADPO)](https://aigenos.github.io/dAIly/digests/digest_20261128.html)
 - **2026-11-29** — [Agentic-Quota-Optimizer (AQO)](https://aigenos.github.io/dAIly/digests/digest_20261129.html)
+- **2026-11-30** — [Agentic-Compliance-Auditor (ACA)](https://aigenos.github.io/dAIly/digests/digest_20261130.html)
