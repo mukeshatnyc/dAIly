@@ -4,7 +4,14 @@
   <link href="https://aigenos.github.io/dAIly/"/>
   <link rel="self" href="https://aigenos.github.io/dAIly/feed.xml"/>
   <id>https://aigenos.github.io/dAIly/</id>
-  <updated>2026-12-03T00:00:00+00:00</updated>
+  <updated>2026-12-04T00:00:00+00:00</updated>
+  <entry>
+    <title>dAIly — December 04, 2026: OpenAI Agents SDK v1.0.0-alpha.4 has shipped, allowing custom instructions to replace the Codex base prompt for finer control over agent behavior. For platform…</title>
+    <link href="https://aigenos.github.io/dAIly/digests/digest_20261204.html"/>
+    <id>https://aigenos.github.io/dAIly/digests/digest_20261204.html</id>
+    <updated>2026-12-04T00:00:00+00:00</updated>
+    <summary>OpenAI Agents SDK v1.0.0-alpha.4 has shipped, allowing custom instructions to replace the Codex base prompt for finer control over agent behavior. For platform…</summary>
+  </entry>
   <entry>
     <title>dAIly — December 03, 2026: OpenAI Agents SDK v1.0.0-alpha.3 has been released, introducing a Python-native harness that mirrors the Codex CLI agent loop. This release formalizes the &quot;harness&quot;…</title>
     <link href="https://aigenos.github.io/dAIly/digests/digest_20261203.html"/>
