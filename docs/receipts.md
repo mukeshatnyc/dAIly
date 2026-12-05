@@ -175,3 +175,4 @@ What this agent said to build, and when. When one of these ships as a product or
 - **2026-12-02** — [Agentic-Scientific-Data-Curator (ASDC)](https://aigenos.github.io/dAIly/digests/digest_20261202.html)
 - **2026-12-03** — [Agentic-Tool-Schema-Firewall (ATSF)](https://aigenos.github.io/dAIly/digests/digest_20261203.html)
 - **2026-12-04** — [Agentic-Multi-Objective-Optimizer (AMOO)](https://aigenos.github.io/dAIly/digests/digest_20261204.html)
+- **2026-12-05** — [Agentic-Physical-Control-Middleware (APCM)](https://aigenos.github.io/dAIly/digests/digest_20261205.html)

@@ -4,7 +4,14 @@
   <link href="https://aigenos.github.io/dAIly/"/>
   <link rel="self" href="https://aigenos.github.io/dAIly/feed.xml"/>
   <id>https://aigenos.github.io/dAIly/</id>
-  <updated>2026-12-04T00:00:00+00:00</updated>
+  <updated>2026-12-05T00:00:00+00:00</updated>
+  <entry>
+    <title>dAIly — December 05, 2026: There is no joint statement from OpenAI and Anthropic regarding newly discovered weaknesses in internet-standard cryptography as of December 5, 2026.</title>
+    <link href="https://aigenos.github.io/dAIly/digests/digest_20261205.html"/>
+    <id>https://aigenos.github.io/dAIly/digests/digest_20261205.html</id>
+    <updated>2026-12-05T00:00:00+00:00</updated>
+    <summary>There is no joint statement from OpenAI and Anthropic regarding newly discovered weaknesses in internet-standard cryptography as of December 5, 2026.</summary>
+  </entry>
   <entry>
     <title>dAIly — December 04, 2026: OpenAI Agents SDK v1.0.0-alpha.4 has shipped, allowing custom instructions to replace the Codex base prompt for finer control over agent behavior. For platform…</title>
     <link href="https://aigenos.github.io/dAIly/digests/digest_20261204.html"/>
