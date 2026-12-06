@@ -4,7 +4,14 @@
   <link href="https://aigenos.github.io/dAIly/"/>
   <link rel="self" href="https://aigenos.github.io/dAIly/feed.xml"/>
   <id>https://aigenos.github.io/dAIly/</id>
-  <updated>2026-12-05T00:00:00+00:00</updated>
+  <updated>2026-12-06T00:00:00+00:00</updated>
+  <entry>
+    <title>dAIly — December 06, 2026: Tencent has released HyMath, a framework that leverages open-weight models and trace-based verification to solve 65 previously unsolved mathematical problems. By…</title>
+    <link href="https://aigenos.github.io/dAIly/digests/digest_20261206.html"/>
+    <id>https://aigenos.github.io/dAIly/digests/digest_20261206.html</id>
+    <updated>2026-12-06T00:00:00+00:00</updated>
+    <summary>Tencent has released HyMath, a framework that leverages open-weight models and trace-based verification to solve 65 previously unsolved mathematical problems. By…</summary>
+  </entry>
   <entry>
     <title>dAIly — December 05, 2026: There is no joint statement from OpenAI and Anthropic regarding newly discovered weaknesses in internet-standard cryptography as of December 5, 2026.</title>
     <link href="https://aigenos.github.io/dAIly/digests/digest_20261205.html"/>
