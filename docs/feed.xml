@@ -4,7 +4,14 @@
   <link href="https://aigenos.github.io/dAIly/"/>
   <link rel="self" href="https://aigenos.github.io/dAIly/feed.xml"/>
   <id>https://aigenos.github.io/dAIly/</id>
-  <updated>2026-12-06T00:00:00+00:00</updated>
+  <updated>2026-12-07T00:00:00+00:00</updated>
+  <entry>
+    <title>dAIly — December 07, 2026: AWS has launched the Amazon Bedrock AgentCore Gateway, a centralized service that unifies multi-service authentication for AI agents behind a single Model Context…</title>
+    <link href="https://aigenos.github.io/dAIly/digests/digest_20261207.html"/>
+    <id>https://aigenos.github.io/dAIly/digests/digest_20261207.html</id>
+    <updated>2026-12-07T00:00:00+00:00</updated>
+    <summary>AWS has launched the Amazon Bedrock AgentCore Gateway, a centralized service that unifies multi-service authentication for AI agents behind a single Model Context…</summary>
+  </entry>
   <entry>
     <title>dAIly — December 06, 2026: Tencent has released HyMath, a framework that leverages open-weight models and trace-based verification to solve 65 previously unsolved mathematical problems. By…</title>
     <link href="https://aigenos.github.io/dAIly/digests/digest_20261206.html"/>
