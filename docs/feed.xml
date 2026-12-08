@@ -4,7 +4,14 @@
   <link href="https://aigenos.github.io/dAIly/"/>
   <link rel="self" href="https://aigenos.github.io/dAIly/feed.xml"/>
   <id>https://aigenos.github.io/dAIly/</id>
-  <updated>2026-12-07T00:00:00+00:00</updated>
+  <updated>2026-12-08T00:00:00+00:00</updated>
+  <entry>
+    <title>dAIly — December 08, 2026: vLLM v0.35.0 has shipped, marking a critical leap in inference infrastructure by introducing native support for NVIDIA Blackwell and AMD MI355X architectures alongside…</title>
+    <link href="https://aigenos.github.io/dAIly/digests/digest_20261208.html"/>
+    <id>https://aigenos.github.io/dAIly/digests/digest_20261208.html</id>
+    <updated>2026-12-08T00:00:00+00:00</updated>
+    <summary>vLLM v0.35.0 has shipped, marking a critical leap in inference infrastructure by introducing native support for NVIDIA Blackwell and AMD MI355X architectures alongside…</summary>
+  </entry>
   <entry>
     <title>dAIly — December 07, 2026: AWS has launched the Amazon Bedrock AgentCore Gateway, a centralized service that unifies multi-service authentication for AI agents behind a single Model Context…</title>
     <link href="https://aigenos.github.io/dAIly/digests/digest_20261207.html"/>
