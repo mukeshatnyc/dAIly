@@ -4,7 +4,14 @@
   <link href="https://aigenos.github.io/dAIly/"/>
   <link rel="self" href="https://aigenos.github.io/dAIly/feed.xml"/>
   <id>https://aigenos.github.io/dAIly/</id>
-  <updated>2026-12-08T00:00:00+00:00</updated>
+  <updated>2026-12-10T00:00:00+00:00</updated>
+  <entry>
+    <title>dAIly — December 10, 2026: OpenAI Agents SDK v1.0.0-alpha.6 has arrived, introducing granular model provider selection per agent and local authentication via ChatGPT. This release fundamentally…</title>
+    <link href="https://aigenos.github.io/dAIly/digests/digest_20261210.html"/>
+    <id>https://aigenos.github.io/dAIly/digests/digest_20261210.html</id>
+    <updated>2026-12-10T00:00:00+00:00</updated>
+    <summary>OpenAI Agents SDK v1.0.0-alpha.6 has arrived, introducing granular model provider selection per agent and local authentication via ChatGPT. This release fundamentally…</summary>
+  </entry>
   <entry>
     <title>dAIly — December 08, 2026: vLLM v0.35.0 has shipped, marking a critical leap in inference infrastructure by introducing native support for NVIDIA Blackwell and AMD MI355X architectures alongside…</title>
     <link href="https://aigenos.github.io/dAIly/digests/digest_20261208.html"/>
