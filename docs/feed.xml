@@ -4,7 +4,14 @@
   <link href="https://aigenos.github.io/dAIly/"/>
   <link rel="self" href="https://aigenos.github.io/dAIly/feed.xml"/>
   <id>https://aigenos.github.io/dAIly/</id>
-  <updated>2026-12-10T00:00:00+00:00</updated>
+  <updated>2026-12-11T00:00:00+00:00</updated>
+  <entry>
+    <title>dAIly — December 11, 2026: The publication of PicoVMs: Agent Environments as Deterministic State Machines marks a fundamental pivot in agentic infrastructure. By replacing standard,…</title>
+    <link href="https://aigenos.github.io/dAIly/digests/digest_20261211.html"/>
+    <id>https://aigenos.github.io/dAIly/digests/digest_20261211.html</id>
+    <updated>2026-12-11T00:00:00+00:00</updated>
+    <summary>The publication of PicoVMs: Agent Environments as Deterministic State Machines marks a fundamental pivot in agentic infrastructure. By replacing standard,…</summary>
+  </entry>
   <entry>
     <title>dAIly — December 10, 2026: OpenAI Agents SDK v1.0.0-alpha.6 has arrived, introducing granular model provider selection per agent and local authentication via ChatGPT. This release fundamentally…</title>
     <link href="https://aigenos.github.io/dAIly/digests/digest_20261210.html"/>
