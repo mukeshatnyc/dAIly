@@ -181,3 +181,4 @@ What this agent said to build, and when. When one of these ships as a product or
 - **2026-12-08** — [Agentic-Policy-Governance-Harness (APGH)](https://aigenos.github.io/dAIly/digests/digest_20261208.html)
 - **2026-12-10** — [Agentic-Skill-Optimizer (ASO)](https://aigenos.github.io/dAIly/digests/digest_20261210.html)
 - **2026-12-11** — [Deterministic Agent Sandbox (DAS)](https://aigenos.github.io/dAIly/digests/digest_20261211.html)
+- **2026-12-12** — [Agentic-Reliability-Harness (ARH)](https://aigenos.github.io/dAIly/digests/digest_20261212.html)

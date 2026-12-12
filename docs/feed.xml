@@ -4,7 +4,14 @@
   <link href="https://aigenos.github.io/dAIly/"/>
   <link rel="self" href="https://aigenos.github.io/dAIly/feed.xml"/>
   <id>https://aigenos.github.io/dAIly/</id>
-  <updated>2026-12-11T00:00:00+00:00</updated>
+  <updated>2026-12-12T00:00:00+00:00</updated>
+  <entry>
+    <title>dAIly — December 12, 2026: OpenAI has released GPT-6.3 Astra, the company's final flagship model of 2026. Benchmarking on Terminal-Bench 4.1 shows it outperforming both Gemini 4 Neon and Claude…</title>
+    <link href="https://aigenos.github.io/dAIly/digests/digest_20261212.html"/>
+    <id>https://aigenos.github.io/dAIly/digests/digest_20261212.html</id>
+    <updated>2026-12-12T00:00:00+00:00</updated>
+    <summary>OpenAI has released GPT-6.3 Astra, the company's final flagship model of 2026. Benchmarking on Terminal-Bench 4.1 shows it outperforming both Gemini 4 Neon and Claude…</summary>
+  </entry>
   <entry>
     <title>dAIly — December 11, 2026: The publication of PicoVMs: Agent Environments as Deterministic State Machines marks a fundamental pivot in agentic infrastructure. By replacing standard,…</title>
     <link href="https://aigenos.github.io/dAIly/digests/digest_20261211.html"/>
