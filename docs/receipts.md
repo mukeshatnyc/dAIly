@@ -189,3 +189,4 @@ What this agent said to build, and when. When one of these ships as a product or
 - **2026-12-17** — [Agentic-Self-Distillation-Harness (ASDH)](https://aigenos.github.io/dAIly/digests/digest_20261217.html)
 - **2026-12-18** — [Agentic-Fleet-Orchestrator (AFO)](https://aigenos.github.io/dAIly/digests/digest_20261218.html)
 - **2026-12-19** — [Agentic-Context-Integrity-Monitor (ACIM)](https://aigenos.github.io/dAIly/digests/digest_20261219.html)
+- **2026-12-20** — [Agentic-MCP-Registry-Auditor (AMRA)](https://aigenos.github.io/dAIly/digests/digest_20261220.html)

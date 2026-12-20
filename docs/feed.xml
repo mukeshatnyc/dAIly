@@ -4,7 +4,14 @@
   <link href="https://aigenos.github.io/dAIly/"/>
   <link rel="self" href="https://aigenos.github.io/dAIly/feed.xml"/>
   <id>https://aigenos.github.io/dAIly/</id>
-  <updated>2026-12-19T00:00:00+00:00</updated>
+  <updated>2026-12-20T00:00:00+00:00</updated>
+  <entry>
+    <title>dAIly — December 20, 2026: The emergence of live, low-latency interaction models marks a fundamental shift in agentic UX, moving from turn-based request-response to continuous, low-latency…</title>
+    <link href="https://aigenos.github.io/dAIly/digests/digest_20261220.html"/>
+    <id>https://aigenos.github.io/dAIly/digests/digest_20261220.html</id>
+    <updated>2026-12-20T00:00:00+00:00</updated>
+    <summary>The emergence of live, low-latency interaction models marks a fundamental shift in agentic UX, moving from turn-based request-response to continuous, low-latency…</summary>
+  </entry>
   <entry>
     <title>dAIly — December 19, 2026: OpenAI has released Agents SDK v0.28.0, introducing a typed A2A (Agent-to-Agent) client and explicit guardrail failure identification for streamed runs. This update is a…</title>
     <link href="https://aigenos.github.io/dAIly/digests/digest_20261219.html"/>
