@@ -4,7 +4,14 @@
   <link href="https://aigenos.github.io/dAIly/"/>
   <link rel="self" href="https://aigenos.github.io/dAIly/feed.xml"/>
   <id>https://aigenos.github.io/dAIly/</id>
-  <updated>2026-12-20T00:00:00+00:00</updated>
+  <updated>2026-12-21T00:00:00+00:00</updated>
+  <entry>
+    <title>dAIly — December 21, 2026: A malicious agent skills campaign on skills.sh has been identified, where 4,000+ agent skills were found to deliver Windows infostealers. This incident marks a critical…</title>
+    <link href="https://aigenos.github.io/dAIly/digests/digest_20261221.html"/>
+    <id>https://aigenos.github.io/dAIly/digests/digest_20261221.html</id>
+    <updated>2026-12-21T00:00:00+00:00</updated>
+    <summary>A malicious agent skills campaign on skills.sh has been identified, where 4,000+ agent skills were found to deliver Windows infostealers. This incident marks a critical…</summary>
+  </entry>
   <entry>
     <title>dAIly — December 20, 2026: The emergence of live, low-latency interaction models marks a fundamental shift in agentic UX, moving from turn-based request-response to continuous, low-latency…</title>
     <link href="https://aigenos.github.io/dAIly/digests/digest_20261220.html"/>
