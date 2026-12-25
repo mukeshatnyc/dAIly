@@ -8,6 +8,13 @@
   <itunes:image href="https://aigenos.github.io/dAIly/assets/aigenos-logo-light.png"/>
   <itunes:explicit>false</itunes:explicit>
   <item>
+    <title>dAIly — December 25, 2026</title>
+    <description>The day's AI briefing, spoken: The Pulse and the Opportunity of the Day.</description>
+    <enclosure url="https://aigenos.github.io/dAIly/audio/digest_20261225.mp3" length="2508288" type="audio/mpeg"/>
+    <guid>https://aigenos.github.io/dAIly/audio/digest_20261225.mp3</guid>
+    <pubDate>Fri, 25 Dec 2026 10:00:00 +0000</pubDate>
+  </item>
+  <item>
     <title>dAIly — December 24, 2026</title>
     <description>The day's AI briefing, spoken: The Pulse and the Opportunity of the Day.</description>
     <enclosure url="https://aigenos.github.io/dAIly/audio/digest_20261224.mp3" length="2220288" type="audio/mpeg"/>
@@ -209,13 +216,6 @@
     <enclosure url="https://aigenos.github.io/dAIly/audio/digest_20261124.mp3" length="2553600" type="audio/mpeg"/>
     <guid>https://aigenos.github.io/dAIly/audio/digest_20261124.mp3</guid>
     <pubDate>Tue, 24 Nov 2026 10:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>dAIly — November 23, 2026</title>
-    <description>The day's AI briefing, spoken: The Pulse and the Opportunity of the Day.</description>
-    <enclosure url="https://aigenos.github.io/dAIly/audio/digest_20261123.mp3" length="2941248" type="audio/mpeg"/>
-    <guid>https://aigenos.github.io/dAIly/audio/digest_20261123.mp3</guid>
-    <pubDate>Mon, 23 Nov 2026 10:00:00 +0000</pubDate>
   </item>
 </channel>
 </rss>
