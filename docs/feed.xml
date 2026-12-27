@@ -4,7 +4,14 @@
   <link href="https://aigenos.github.io/dAIly/"/>
   <link rel="self" href="https://aigenos.github.io/dAIly/feed.xml"/>
   <id>https://aigenos.github.io/dAIly/</id>
-  <updated>2026-12-26T00:00:00+00:00</updated>
+  <updated>2026-12-27T00:00:00+00:00</updated>
+  <entry>
+    <title>dAIly — December 27, 2026: Google DeepMind has released dedicated cryptanalysis safeguards for Gemini, a hardening layer designed to address risks in cryptographic implementations. This move…</title>
+    <link href="https://aigenos.github.io/dAIly/digests/digest_20261227.html"/>
+    <id>https://aigenos.github.io/dAIly/digests/digest_20261227.html</id>
+    <updated>2026-12-27T00:00:00+00:00</updated>
+    <summary>Google DeepMind has released dedicated cryptanalysis safeguards for Gemini, a hardening layer designed to address risks in cryptographic implementations. This move…</summary>
+  </entry>
   <entry>
     <title>dAIly — December 26, 2026: The publication of RSI-Galaxy and RSIBench marks a pivot toward self-evolving agent harnesses. These papers demonstrate that the &quot;harness&quot;—the scaffold governing…</title>
     <link href="https://aigenos.github.io/dAIly/digests/digest_20261226.html"/>
