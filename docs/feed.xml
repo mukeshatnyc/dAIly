@@ -4,7 +4,14 @@
   <link href="https://aigenos.github.io/dAIly/"/>
   <link rel="self" href="https://aigenos.github.io/dAIly/feed.xml"/>
   <id>https://aigenos.github.io/dAIly/</id>
-  <updated>2026-12-27T00:00:00+00:00</updated>
+  <updated>2026-12-28T00:00:00+00:00</updated>
+  <entry>
+    <title>dAIly — December 28, 2026: AWS has launched Amazon Bedrock Managed Agents for OpenAI (BMA), a managed capability that runs OpenAI’s agent loop directly on Amazon Bedrock infrastructure. This…</title>
+    <link href="https://aigenos.github.io/dAIly/digests/digest_20261228.html"/>
+    <id>https://aigenos.github.io/dAIly/digests/digest_20261228.html</id>
+    <updated>2026-12-28T00:00:00+00:00</updated>
+    <summary>AWS has launched Amazon Bedrock Managed Agents for OpenAI (BMA), a managed capability that runs OpenAI’s agent loop directly on Amazon Bedrock infrastructure. This…</summary>
+  </entry>
   <entry>
     <title>dAIly — December 27, 2026: Google DeepMind has released dedicated cryptanalysis safeguards for Gemini, a hardening layer designed to address risks in cryptographic implementations. This move…</title>
     <link href="https://aigenos.github.io/dAIly/digests/digest_20261227.html"/>

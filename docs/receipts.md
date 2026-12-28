@@ -197,3 +197,4 @@ What this agent said to build, and when. When one of these ships as a product or
 - **2026-12-25** — [Agentic-Organizational-Governance-Harness (AOGH)](https://aigenos.github.io/dAIly/digests/digest_20261225.html)
 - **2026-12-26** — [Agentic-Harness-Evolution-Engine (AHEE)](https://aigenos.github.io/dAIly/digests/digest_20261226.html)
 - **2026-12-27** — [Agentic-Cryptographic-Verification-Harness (ACVH)](https://aigenos.github.io/dAIly/digests/digest_20261227.html)
+- **2026-12-28** — [Universal Agent-Identity Proxy (UAIP)](https://aigenos.github.io/dAIly/digests/digest_20261228.html)
