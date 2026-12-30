@@ -199,3 +199,4 @@ What this agent said to build, and when. When one of these ships as a product or
 - **2026-12-27** — [Agentic-Cryptographic-Verification-Harness (ACVH)](https://aigenos.github.io/dAIly/digests/digest_20261227.html)
 - **2026-12-28** — [Universal Agent-Identity Proxy (UAIP)](https://aigenos.github.io/dAIly/digests/digest_20261228.html)
 - **2026-12-29** — [Agentic-Identity-Governance-Harness (AIGH)](https://aigenos.github.io/dAIly/digests/digest_20261229.html)
+- **2026-12-30** — [Agentic-Schema-Reconciliation-Harness (ASRH)](https://aigenos.github.io/dAIly/digests/digest_20261230.html)
