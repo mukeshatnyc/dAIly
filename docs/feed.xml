@@ -4,7 +4,14 @@
   <link href="https://aigenos.github.io/dAIly/"/>
   <link rel="self" href="https://aigenos.github.io/dAIly/feed.xml"/>
   <id>https://aigenos.github.io/dAIly/</id>
-  <updated>2026-12-30T00:00:00+00:00</updated>
+  <updated>2026-12-31T00:00:00+00:00</updated>
+  <entry>
+    <title>dAIly — December 31, 2026: The research paper Omni Agents' Last Exam (Wang et al.) exposes a critical ceiling in current agentic systems: while models excel at isolated perception and tool…</title>
+    <link href="https://aigenos.github.io/dAIly/digests/digest_20261231.html"/>
+    <id>https://aigenos.github.io/dAIly/digests/digest_20261231.html</id>
+    <updated>2026-12-31T00:00:00+00:00</updated>
+    <summary>The research paper Omni Agents' Last Exam (Wang et al.) exposes a critical ceiling in current agentic systems: while models excel at isolated perception and tool…</summary>
+  </entry>
   <entry>
     <title>dAIly — December 30, 2026: NAVER CLOUD has released HyperCLOVA X OMNI, a multimodal model specifically architected for real-world agentic services. By integrating native support for text, image,…</title>
     <link href="https://aigenos.github.io/dAIly/digests/digest_20261230.html"/>
