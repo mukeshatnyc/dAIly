@@ -201,3 +201,4 @@ What this agent said to build, and when. When one of these ships as a product or
 - **2026-12-29** — [Agentic-Identity-Governance-Harness (AIGH)](https://aigenos.github.io/dAIly/digests/digest_20261229.html)
 - **2026-12-30** — [Agentic-Schema-Reconciliation-Harness (ASRH)](https://aigenos.github.io/dAIly/digests/digest_20261230.html)
 - **2026-12-31** — [Agentic-AV-Workflow-Orchestrator](https://aigenos.github.io/dAIly/digests/digest_20261231.html)
+- **2027-01-01** — [Agentic-Ontology-Matching-Harness](https://aigenos.github.io/dAIly/digests/digest_20270101.html)
